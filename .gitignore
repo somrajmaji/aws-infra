@@ -1,5 +1,12 @@
 
-.aws/
+# AWS private keys (never commit these)
 *.pem
-.env
+*.key
+
+# AWS credentials & config
+.aws/
+*.env
+
+# OS noise
+.DS_Store
 
